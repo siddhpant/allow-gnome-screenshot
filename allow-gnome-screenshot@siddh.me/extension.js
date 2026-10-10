@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: GPL-2.0-or-later
 // Copyright (C) 2025  Siddh Raman Pant <@siddhpant on GitHub>
 
 import * as Main from "resource:///org/gnome/shell/ui/main.js";
