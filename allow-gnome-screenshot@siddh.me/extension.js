@@ -91,6 +91,7 @@ export default class AllowGnomeScreenshot extends Extension {
 
 		// Remove from pending set.
 		checker._uninitializedNames.delete(APP_NAME);
+		checker._allowlistMap.delete(APP_NAME);
 
 		this._we_added_it = false;
 	}
